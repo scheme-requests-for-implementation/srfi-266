@@ -77,3 +77,14 @@
 
 (include "test-sets.scm")
 
+;--------------------------------------------------------
+
+(let* ((+ 10)
+       (r (expr 5 - +)))
+    (test-begin "test expr syntax (rebound +)")
+    (test-equal '(5 - +) -5 r)
+    (display "(5 - +)  => ")
+    (display r)
+    (newline)
+    (test-end "test expr syntax (rebound +)"))
+
