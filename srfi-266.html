@@ -24,10 +24,9 @@ code.expr-keyword {
 
 <h2 id="status">Status</h2>
 
-    <p>This SRFI is currently in <em>draft</em> status.  Here is <a href="https://srfi.schemers.org/srfi-process.html">an explanation</a> of each status that a SRFI can hold.  To provide input on this SRFI, please send email to <code><a href="mailto:srfi+minus+266+at+srfi+dotschemers+dot+org">srfi-266@<span class="antispam">nospam</span>srfi.schemers.org</a></code>.  To subscribe to the list, follow <a href="https://srfi.schemers.org/srfi-list-subscribe.html">these instructions</a>.  You can access previous messages via the mailing list <a href="https://srfi-email.schemers.org/srfi-266/">archive</a>.</p>
+    <p>This SRFI is currently in <em>final</em> status.  Here is <a href="https://srfi.schemers.org/srfi-process.html">an explanation</a> of each status that a SRFI can hold.  To provide input on this SRFI, please send email to <code><a href="mailto:srfi+minus+266+at+srfi+dotschemers+dot+org">srfi-266@<span class="antispam">nospam</span>srfi.schemers.org</a></code>.  To subscribe to the list, follow <a href="https://srfi.schemers.org/srfi-list-subscribe.html">these instructions</a>.  You can access previous messages via the mailing list <a href="https://srfi-email.schemers.org/srfi-266/">archive</a>.</p>
     <ul>
       <li>Received: 2026-01-12</li>
-      <li>60-day deadline: 2026-03-17</li>
       <li>Draft #1 published: 2026-01-16</li>
       <li>Draft #2 published: 2026-03-08</li>
       <li>Draft #3 published: 2026-03-30</li>
@@ -36,6 +35,7 @@ code.expr-keyword {
       <li>Draft #6 published: 2026-08-30</li>
       <li>Draft #7 published: 2026-10-22</li>
       <li>Draft #8 published: 2026-11-28</li>
+      <li>Finalized: 2026-12-04</li>
     </ul>
 
 <h2 id="abstract">Abstract</h2>
@@ -43,17 +43,6 @@ code.expr-keyword {
 <p>The syntax <code class="expr-keyword">expr</code> allows Scheme programmers to
 write arithmetic expressions using a syntax similar to mathematical
 notation, potentially improving the readability of Scheme programs.</p>
-
-<h2 id="issues">Issues</h2>
-
-<p>Scheme's natural syntax for expressing formulae has its own quality.
-First of all, it is never ambiguous, and it does not need to define
-any operator priority. Conversely, syntax <code class="expr-keyword">expr</code>
-introduces a kind of ambiguity that cannot be removed.</p>
-
-<p>Because of missing implementation, attributable to language restrictions,
-the current version does not allow adding new operators or
-redefining an existing operator.</p>
 
 <h2 id="toc">Table of contents</h2>
 <ul>

@@ -11,7 +11,7 @@ keywords: [[https://srfi.schemers.org/?keywords=syntax][Syntax]]
 
 This repository hosts [[https://srfi.schemers.org/srfi-266/][SRFI 266]]: The expr syntax, a [[https://srfi.schemers.org/][Scheme Request for Implementation]].
 
-This SRFI is in /draft/ status.
+This SRFI is in /final/ status.
 See also [[/srfi-105/][SRFI 105: Curly-infix-expressions]].
 The full documentation for this SRFI can be found in the [[https://srfi.schemers.org/srfi-266/srfi-266.html][SRFI Document]].
 
