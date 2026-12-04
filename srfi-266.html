@@ -51,8 +51,8 @@ First of all, it is never ambiguous, and it does not need to define
 any operator priority. Conversely, syntax <code class="expr-keyword">expr</code>
 introduces a kind of ambiguity that cannot be removed.</p>
 
-<p>Because of missing implementation, attributable to langage restrictions,
-the current version does not allow adding new operator or
+<p>Because of missing implementation, attributable to language restrictions,
+the current version does not allow adding new operators or
 redefining an existing operator.</p>
 
 <h2 id="toc">Table of contents</h2>
@@ -145,7 +145,7 @@ differs from SRFI 105 on the following points:</p>
 <li>its usage is clearly identified by using <code class="expr-keyword">expr</code>.</li>
 </ul>
 
-<p>However, SRFI-105 is compatible with this SRFI when <i>$nfx$</i>
+<p>However, SRFI 105 is compatible with this SRFI when <i>$nfx$</i>
 is defined as below:</p>
 
 <pre>
@@ -163,7 +163,7 @@ is defined as below:</p>
 
 <pre><code>(srfi srfi-266)</code></pre>
 
-<p>According to SRFI 261, items exported by this SRFI can be imported
+<p>According to <a href="https://srfi.schemers.org/srfi-261/">SRFI 261</a>, items exported by this SRFI can be imported
 using:</p>
 
 <pre><code>   (import (srfi srfi-266))</code></pre>
@@ -242,7 +242,7 @@ operators, calls and subexpressions.</p>
   <a href="#operators">operators</a> defined by
   <code class="expr-keyword">expr</code>.</p>
 
-  <p>Each operator is associated to an operation which is a procedure or a syntax.
+  <p>Each operator is associated with an operation which is a procedure or syntax.
   The behaviour of syntax <code class="expr-keyword">expr</code> is to translate
   usage of operators to calls to operations. This is done using rules
   of replacement involving the type of the operator and its priority.</p>
@@ -432,7 +432,7 @@ even if it looks like it should be <code>-3</code>).</p>
 
 <h3 id="sub-expressions">Subexpressions</h3>
 
-<p>Expressions can have subexpressions, wich are list data
+<p>Expressions can have subexpressions, which are list data
 (i.e. lexically, they are enclosed in parentheses).</p>
 
 <p>Subexpression also appear as argument in calls.</p>
@@ -444,7 +444,7 @@ even if it looks like it should be <code>-3</code>).</p>
   <dd>
     <p>Except if made of only one list,
     a subexpression <b><code>(a ...)</code></b>
-    expands as <b><code>(expr a ...)</code></b>.</p>
+    expands to <b><code>(expr a ...)</code></b>.</p>
   </dd>
 
   <dt>escaping</dt>
@@ -546,20 +546,20 @@ even if it looks like it should be <code>-3</code>).</p>
 
 <p>Previous draft versions of this SRFI were using symbols for operators,
 not the binding of identifiers. This has been rejected because it was
-breaking solid foundation. The implication is that I was not more able
-to provide an implementation allowing to add operators or to redefine
+breaking a solid foundation. The implication is that I was not more able
+to provide an implementation allowing adding operators or redefining
 existing operators.</p>
 
 <p>The ability to add operators to <code class="expr-keyword">expr</code>
-was requested in the discussion, and I'm sad to give up on it. So I hope
+was requested in the discussion, and I'm sad to have given up on it.  I hope
 that a later proposal will extend this SRFI with this feature,
 something like <code>(srfi srfi-266 extend)</code> perhaps.</p>
 
 <p>It appears that <code>identifier-property</code> can allow
-to implement this SRFI and solve the extension issue.
+one to implement this SRFI and solve the extension issue.
 Alas, during my implementation trials, it can't be done
 using Chez Scheme because symbols for syntax can't be used
-as identifier neither as target nor as property.</p>
+as identifiers, neither as target nor as property.</p>
 
 <h2 id="implementation">Implementation</h2>
 
@@ -567,7 +567,7 @@ as identifier neither as target nor as property.</p>
 using standard Scheme macros, using implementation specific macros, or
 using the internals of implementations.</p>
 
-<p>The sample implementation is for guile and uses syntax-case.</p>
+<p>The sample implementation is for Guile and uses <code>syntax-case</code>.</p>
 
 <a href="https://srfi.schemers.org/srfi-266/srfi-266.tgz">Source for the sample implementation.</a>
 
